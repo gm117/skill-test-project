@@ -1,7 +1,3 @@
-# 1. Create the skill folder
-mkdir -p .claude/skills/commit-msg
-# 2. Create SKILL.md
-cat > .claude/skills/commit-msg/SKILL.md << 'EOF'
 ---
 name: commit-msg
 description: Generate conventional commit
@@ -13,4 +9,4 @@ description: Generate conventional commit
 3. Generate: <type>(<scope>): <subject>
  Types: feat fix refactor docs test chore
 4. Subject under 50 chars, body = WHY
-EOF
+
